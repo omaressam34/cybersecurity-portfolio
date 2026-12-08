@@ -1,20 +1,20 @@
 # Northstar — Cloud Security Roadmap Dashboard
 
-لوحة تفاعلية عربية لتنظيم مسار تعلّم Cloud Security على AWS، من الأساسيات إلى IAM وعمليات الكشف والاستجابة وDevSecOps.
+An interactive Arabic language dashboard for organizing an AWS Cloud Security learning path, from cloud fundamentals through IAM, detection and response, and DevSecOps.
 
-## التشغيل
+## Run locally
 
-نزّل ملفات هذا المجلد معًا، ثم افتح `index.html` في Chrome أو Edge. لا تحتاج اللوحة إلى Backend أو تسجيل دخول. يلزم الإنترنت لفتح الروابط الخارجية والمصادر.
+Download all files in this folder together, then open `index.html` in a modern browser such as Chrome or Edge. The dashboard does not require a backend or an account. An internet connection is needed to open external resources.
 
-## ما تتضمنه
+## What is included
 
-- خطة من 22 أسبوعًا بمعدل مستهدف 20 ساعة أسبوعيًا (440 ساعة إجمالًا).
-- ست مراحل، خريطة أسبوعية، مشاريع مقترحة، ومكتبة مصادر.
-- قوائم إنجاز وملاحظات وتاريخ بداية محفوظة في Local Storage على المتصفح والجهاز الحالي.
-- تصدير واستيراد نسخة احتياطية بصيغة JSON.
+- A 22 week roadmap with a target pace of 20 hours per week (440 hours total).
+- Six learning phases, a week by week plan, suggested projects, and a resource library.
+- Progress checklists, notes, and a start date saved in Local Storage in the current browser and on the current device.
+- JSON backup export and import.
 
-## الخصوصية والاستخدام
+## Privacy and scope
 
-التقدم والملاحظات لا تُرسل إلى خادم؛ تحفظها اللوحة محليًا في المتصفح. استخدم التصدير لنقل نسخة احتياطية بين الأجهزة. الخطة إطار تعلّم مقترح وليست ضمانًا لوظيفة أو مستوى مهني.
+Progress and notes stay in the browser and are not sent to a backend. Export a backup to move your data to another device. This roadmap is a learning guide, not a guarantee of employment or professional readiness.
 
-المصادر الخارجية، ومنها تمارين أمنية عملية، للاستخدام ضمن النطاقات المصرح بها فقط. راجع شروط كل مصدر قبل الاستخدام.
+Use external security practice resources only within explicitly authorized scope, and follow each resource's terms.
