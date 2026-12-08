@@ -1,21 +1,21 @@
 # Cybersecurity Portfolio
 
-A growing portfolio focused on **Cloud Security** and **Identity and Access Management (IAM)**. It will collect structured study notes, hands-on labs, and practical security projects.
+A cybersecurity portfolio focused on **Cloud Security** and **Identity and Access Management (IAM)**, alongside hands-on bug hunting and vulnerability research. I have practical experience identifying security vulnerabilities and reporting them through authorized disclosure channels.
 
 ## Focus areas
 
 - **Cloud Security:** secure cloud foundations, identity, least privilege, and monitoring.
-- **IAM:** authentication and authorization, roles and policies, access reviews, lifecycle, and federation.
-- **Offensive Security:** foundational practice in authorized labs, with an emphasis on understanding attack paths and improving defenses.
+- **IAM:** authentication and authorization, role and policy design, access reviews, identity lifecycle, and federation.
+- **Bug Hunting & Vulnerability Research:** finding security weaknesses, validating impact responsibly, and reporting findings through authorized disclosure channels.
 
 ## Repository layout
 
 - `notes/` — organized study notes and concise references.
-- `labs/` — reproducible exercises in authorized environments.
-- `projects/` — practical security projects and write-ups.
+- `vulnerability-research/` — sanitized research notes and write-ups that are safe to publish.
+- `projects/` — practical security tools, implementations, and project write-ups.
 
 This portfolio is being built; notes and projects will be added as they are prepared for sharing.
 
-## Responsible testing
+## Responsible disclosure
 
-Offensive testing is limited to systems I own or have explicit permission to assess. Do not commit credentials, tokens, private keys, personal data, or confidential documents.
+Only publish vulnerability details when disclosure is authorized and applicable program rules allow it. Do not commit credentials, tokens, private keys, personal data, confidential reports, or details that could expose an unpatched system.
