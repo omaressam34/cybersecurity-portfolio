@@ -2,6 +2,10 @@
 
 An interactive Arabic language dashboard for organizing an AWS Cloud Security learning path, from cloud fundamentals through IAM, detection and response, and DevSecOps.
 
+## Live demo
+
+[Open the Cloud Security Roadmap Dashboard](https://omaressam34.github.io/cybersecurity-portfolio/)
+
 ## Run locally
 
 Download all files in this folder together, then open `index.html` in a modern browser such as Chrome or Edge. The dashboard does not require a backend or an account. An internet connection is needed to open external resources.
