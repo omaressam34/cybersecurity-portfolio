@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="theme-color" content="#0b1118" />
+  <title>Cloud Security Engineer | Career Roadmap</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <div class="brand-mark">⌁</div>
+        <div><div class="brand-name">NORTHSTAR</div><div class="brand-sub">CAREER OS / 2026—27</div></div>
+      </div>
+      <div class="profile-mini">
+        <div class="avatar">CS</div>
+        <div><strong>Cloud Security Path</strong><span>Personal learning workspace</span></div>
+      </div>
+      <div class="nav-label">WORKSPACE</div>
+      <nav class="nav-list">
+        <button class="nav-link active" data-page="overview"><span class="nav-icon">◫</span> نظرة عامة</button>
+        <button class="nav-link" data-page="roadmap"><span class="nav-icon">⌁</span> المراحل والخطة</button>
+        <button class="nav-link" data-page="weekly"><span class="nav-icon">▦</span> خريطة الـ 22 أسبوع</button>
+        <button class="nav-link" data-page="projects"><span class="nav-icon">⬡</span> المشاريع العملية</button>
+        <button class="nav-link" data-page="resources"><span class="nav-icon">↗</span> مكتبة المصادر</button>
+        <button class="nav-link" data-page="routine"><span class="nav-icon">◷</span> نظام المذاكرة</button>
+        <button class="nav-link" data-page="notes"><span class="nav-icon">▤</span> ملاحظاتي</button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="save-indicator"><i></i><span>الحفظ تلقائي على جهازك</span></div>
+        <div class="sidebar-note">نسخة محلية مستقلة<br><b>لا تحتاج إلى تسجيل دخول</b></div>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar">
+        <button class="mobile-menu" id="mobileMenu" aria-label="فتح القائمة">☰</button>
+        <div class="breadcrumbs"><span>WORKSPACE</span><b>/</b><strong id="pageCrumb">نظرة عامة</strong></div>
+        <div class="top-actions">
+          <span class="local-pill"><i></i> LOCAL MODE</span>
+          <button class="icon-button" id="exportBtn" title="تصدير نسخة احتياطية">⇩</button>
+          <button class="icon-button" id="importBtn" title="استيراد نسخة احتياطية">⇧</button>
+          <input type="file" id="importFile" accept="application/json" hidden />
+        </div>
+      </header>
+
+      <section class="page active" id="page-overview">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <div class="eyebrow"><span class="eyebrow-dot"></span> YOUR NEXT CAREER CHAPTER</div>
+            <h1>من أساسيات الـ Cloud<br><em>إلى Cloud Security Engineer.</em></h1>
+            <p>مسار من أول احتكاك بالـ Cloud لحد Cloud Security Engineer: 4 أسابيع أساسيات، ثم أمن AWS بعقلية المهاجم، ثم Detection وDevSecOps، وتقديم على وظايف من أسبوع 12.</p>
+            <div class="hero-actions">
+              <button class="btn-primary" data-goto="roadmap">استكشف الخطة <span>←</span></button>
+              <button class="btn-quiet" data-goto="weekly">ابدأ من الأسبوع الأول</button>
+            </div>
+          </div>
+          <div class="hero-art" aria-hidden="true">
+            <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+            <div class="core-shield"><span>◇</span><small>CLOUD<br/>SECURITY</small></div>
+            <div class="orbit-node node-a">IAM</div><div class="orbit-node node-b">IaC</div><div class="orbit-node node-c">CI/CD</div><div class="orbit-node node-d">AWS</div>
+            <div class="art-caption">BUILD SECURE<br/>BY DESIGN</div>
+          </div>
+        </div>
+
+        <div class="stats-grid">
+          <article class="stat-card"><div class="stat-icon green">⌁</div><div class="stat-label">مدة الخطة المستهدفة</div><div class="stat-value">22 <small>أسبوع</small></div><div class="stat-foot">حوالي 5 شهور</div></article>
+          <article class="stat-card"><div class="stat-icon blue">◷</div><div class="stat-label">إجمالي وقت الدراسة</div><div class="stat-value">440 <small>ساعة</small></div><div class="stat-foot">20 ساعة × 22 أسبوع</div></article>
+          <article class="stat-card"><div class="stat-icon purple">⬡</div><div class="stat-label">مشاريع الـ Portfolio</div><div class="stat-value">06 <small>مشاريع</small></div><div class="stat-foot">مخرجات قابلة للعرض على GitHub</div></article>
+          <article class="stat-card"><div class="stat-icon amber">◎</div><div class="stat-label">مراحل التعلم</div><div class="stat-value">06 <small>مراحل</small></div><div class="stat-foot">Foundations → Security → IaC → DevSecOps</div></article>
+        </div>
+
+        <div class="section-heading"><div><div class="eyebrow">YOUR PROGRESS</div><h2>لوحة التقدم</h2></div><span class="muted" id="lastSaved">يتم الحفظ تلقائيًا</span></div>
+        <div class="progress-panel">
+          <div class="progress-main">
+            <div class="progress-title"><div><strong>التقدم العام للخطة</strong><span>مبني على إنجاز المهام والمخرجات المحددة</span></div><div class="big-percent" id="overallPercent">0%</div></div>
+            <div class="progress-track"><div class="progress-fill" id="overallBar"></div></div>
+            <div class="progress-legend"><span><i class="legend-dot green-dot"></i><b id="doneCount">0</b> مهمة مكتملة</span><span><i class="legend-dot gray-dot"></i><b id="remainingCount">0</b> متبقية</span><span id="currentPhaseLabel">المرحلة الحالية: الأولى</span></div>
+          </div>
+          <div class="progress-ring-wrap"><div class="progress-ring" id="progressRing"><div><b id="ringPercent">0%</b><small>COMPLETE</small></div></div></div>
+        </div>
+
+        <div class="two-column">
+          <div class="panel-card next-card">
+            <div class="card-top"><div><div class="eyebrow">START HERE</div><h3>الخطوة اللي تبدأ منها</h3></div><span class="status-chip">WEEK 01</span></div>
+            <h4>AWS Cloud Practitioner Essentials</h4>
+            <p>ابدأ بتأسيس فهمك للـ Cloud وAWS. بعده AWS Technical Essentials، ثم Cloud Quest: Cloud Practitioner.</p>
+            <div class="mini-tags"><span>AWS Fundamentals</span><span>Cloud Concepts</span><span>Security Basics</span></div>
+            <a class="text-link" href="https://explore.skillbuilder.aws/learn/courses/134/aws-cloud-practitioner-essentials" target="_blank" rel="noopener">افتح الكورس الرسمي <b>↗</b></a>
+          </div>
+          <div class="panel-card focus-card">
+            <div class="card-top"><div><div class="eyebrow">CAREER DIRECTION</div><h3>التخصص المستهدف</h3></div><span class="target-icon">✳</span></div>
+            <div class="career-stack"><div class="career-primary"><span>PRIMARY SPECIALIZATION</span><strong>Cloud Security Engineering</strong><small>AWS · IAM · Network · Detection · Architecture</small></div><div class="career-plus">+</div><div class="career-secondary"><span>COMPLEMENTARY SKILL</span><strong>DevSecOps</strong><small>CI/CD · IaC · Containers · Security Automation</small></div></div>
+          </div>
+        </div>
+
+        <div class="section-heading"><div><div class="eyebrow">ROADMAP AT A GLANCE</div><h2>رحلتك في 6 مراحل</h2></div><button class="inline-link" data-goto="roadmap">عرض التفاصيل ←</button></div>
+        <div class="phase-overview-grid" id="phaseOverview"></div>
+        <div class="callout warning-callout"><span class="callout-icon">!</span><div><strong>ملاحظة واقعية</strong><p>إنهاء الخطة لا يحوّلك تلقائيًا إلى Senior. هدف الـ 22 أسبوع هو تأسيس قوي ومشاريع تساعدك تستهدف فرص Junior المناسبة. الوصول إلى Senior يحتاج خبرة فعلية في بيئات Production ومسؤوليات أوسع على مدار سنوات.</p></div></div>
+      </section>
+
+      <section class="page" id="page-roadmap">
+        <div class="page-intro"><div class="eyebrow">THE LEARNING SYSTEM</div><h1>المراحل والخطة</h1><p>كل مرحلة لها هدف، موضوعات أساسية، أدوات، مشروع، ومخرجات واضحة. افتح المرحلة عشان تشوف تفاصيلها وتعلّم على اللي تخلصه.</p></div>
+        <div class="roadmap-summary-strip"><div><b>440</b><span>ساعة إجمالية</span></div><div><b>20h</b><span>كل أسبوع</span></div><div><b>6</b><span>مشاريع رئيسية</span></div><div><b>22</b><span>أسبوع</span></div></div>
+        <div class="phase-list" id="phaseList"></div>
+      </section>
+
+      <section class="page" id="page-weekly">
+        <div class="page-intro"><div class="eyebrow">22-WEEK EXECUTION MAP</div><h1>خريطة الـ 22 أسبوع</h1><p>دي الخريطة التنفيذية: أسبوع بأسبوع، عشان تعرف تذاكر إيه، تطبّق إيه، وإيه الناتج المطلوب قبل ما تنتقل للي بعده.</p></div>
+        <div class="weekly-controls"><div class="filter-pills" id="weekFilters"><button class="filter-pill active" data-filter="all">كل الأسابيع</button><button class="filter-pill" data-filter="1">Foundations</button><button class="filter-pill" data-filter="2">AWS Security Core</button><button class="filter-pill" data-filter="3">IaC & Automation</button><button class="filter-pill" data-filter="4">Detection & Response</button><button class="filter-pill" data-filter="5">DevSecOps</button><button class="filter-pill" data-filter="6">Cert & Hiring</button></div><div class="search-box"><span>⌕</span><input id="weekSearch" type="search" placeholder="ابحث عن موضوع أو أداة..." /></div></div>
+        <div class="week-grid" id="weekGrid"></div>
+      </section>
+
+      <section class="page" id="page-projects">
+        <div class="page-intro"><div class="eyebrow">PROOF OF SKILL</div><h1>المشاريع العملية</h1><p>المشاريع هي الدليل على إنك بتعرف تطبّق. وثّق كل مشروع بالصور والـ Architecture Diagram والقرارات الأمنية والنتائج.</p></div>
+        <div class="project-guideline"><div class="guideline-mark">⌘</div><div><strong>قاعدة الـ Portfolio</strong><p>كل Repo لازم يحتوي README واضح، الهدف، Architecture، خطوات التشغيل، قرارات الأمان، Screenshots، Known Limitations، وطريقة تنظيف الموارد المدفوعة.</p></div></div>
+        <div class="project-grid" id="projectGrid"></div>
+      </section>
+
+      <section class="page" id="page-resources">
+        <div class="page-intro"><div class="eyebrow">CURATED LEARNING LIBRARY</div><h1>مكتبة المصادر</h1><p>الأولوية للمصادر الرسمية والتوثيق العملي. استخدمها جنب الخطة، مش كقائمة كورسات لازم تخلصها كلها.</p></div>
+        <div class="resource-notice"><span>✦</span><div><strong>ابدأ بالمصادر الأساسية فقط</strong><p>استخدم المصادر المربوطة بأسبوعك الحالي بس (هتلاقيها في خريطة الأسابيع). الباقي للرجوع.</p></div></div>
+        <div class="resource-toolbar"><div class="search-box"><span>⌕</span><input id="resourceSearch" type="search" placeholder="ابحث عن مصدر أو أداة..." /></div><div class="filter-pills" id="resourceFilters"><button class="filter-pill active" data-category="all">الكل</button><button class="filter-pill" data-category="aws">AWS</button><button class="filter-pill" data-category="iac">IaC</button><button class="filter-pill" data-category="devops">DevOps</button><button class="filter-pill" data-category="security">Security</button><button class="filter-pill" data-category="career">Career</button></div></div>
+        <div id="resourceGroups"></div>
+      </section>
+
+      <section class="page" id="page-routine">
+        <div class="page-intro"><div class="eyebrow">CONSISTENCY OVER INTENSITY</div><h1>نظام المذاكرة الأسبوعي</h1><p>الخطة مبنية على 20 ساعة أسبوعيًا. التوزيع ده بيدي مساحة للفهم والتطبيق والمشاريع والمراجعة.</p></div>
+        <div class="routine-hero"><div><div class="eyebrow">WEEKLY COMMITMENT</div><div class="routine-number">20 <small>ساعة / أسبوع</small></div><p>4 ساعات يوميًا × 5 أيام، ويومين راحة أو مراجعة خفيفة.</p></div><div class="routine-mini-ring"><b>5</b><span>STUDY<br/>DAYS</span></div></div>
+        <div class="routine-breakdown" id="routineBreakdown"></div>
+        <div class="panel-card day-template"><div class="eyebrow">SUGGESTED DAILY TEMPLATE</div><h3>شكل يوم مذاكرة مقترح — 5 ساعات</h3><div class="timeline" id="dailyTimeline"></div></div>
+        <div class="panel-card weekly-review"><div class="card-top"><div><div class="eyebrow">WEEKLY REVIEW</div><h3>مراجعة نهاية الأسبوع</h3></div><span class="status-chip">REPEAT WEEKLY</span></div><div class="review-checks"><label><input type="checkbox" data-persist="review-concepts"> أقدر أشرح المفاهيم من غير ما أرجع للمصدر.</label><label><input type="checkbox" data-persist="review-lab"> نفذت Lab بإيدي وسجلت النتيجة.</label><label><input type="checkbox" data-persist="review-project"> حققت ناتج واضح في المشروع.</label><label><input type="checkbox" data-persist="review-notes"> كتبت Notes وحدثت README أو سجل التعلم.</label><label><input type="checkbox" data-persist="review-next"> حددت نقاط الضعف وأهداف الأسبوع القادم.</label></div></div>
+        <div class="callout warning-callout"><span class="callout-icon">!</span><div><strong>20 ساعة برضه مش قليلة</strong><p>لو بدأت جودة تركيزك تقل أو بقيت بتنجز ساعات من غير استيعاب، قلّل مؤقتًا أو وزّع الحمل. الاستمرارية والتطبيق أهم من الالتزام الشكلي بالرقم.</p></div></div>
+      </section>
+
+      <section class="page" id="page-notes">
+        <div class="page-intro"><div class="eyebrow">PERSONAL KNOWLEDGE BASE</div><h1>ملاحظاتي وسجل التعلم</h1><p>اكتب أسئلتك، الأخطاء اللي قابلتك، أو قرارات الـ Architecture. الملاحظات محفوظة محليًا في نفس المتصفح.</p></div>
+        <div class="notes-layout"><div class="panel-card notes-editor"><div class="card-top"><div><div class="eyebrow">QUICK NOTES</div><h3>مساحة تدوين حرة</h3></div><span class="save-tag">AUTO-SAVED</span></div><textarea id="personalNotes" placeholder="مثال:\n- الفرق بين IAM User وIAM Role...\n- محتاج أراجع VPC Route Tables...\n- مشكلة ظهرت في Terraform plan وحلها..."></textarea><div class="notes-foot"><span id="notesStatus">يتم الحفظ تلقائيًا</span><button class="btn-outline" id="downloadNotes">تنزيل الملاحظات TXT</button></div></div>
+        <div class="panel-card start-date-card"><div class="eyebrow">YOUR TIMELINE</div><h3>تاريخ بداية الخطة</h3><p>اختياري — اختار تاريخ البداية عشان الصفحة تحسب لك مواعيد الأسابيع المستهدفة.</p><input type="date" id="startDate" /><div class="date-result" id="dateResult">لم يتم تحديد تاريخ بداية بعد.</div><button class="btn-outline danger-outline" id="resetProgress">إعادة تعيين كل التقدم</button></div></div>
+        <div class="panel-card backup-card"><div><strong>احتفظ بنسخة احتياطية</strong><p>التقدم محفوظ على نفس الجهاز والمتصفح. استخدم Export Backup قبل تغيير الجهاز أو المتصفح.</p></div><button class="btn-primary" id="exportBtn2">تصدير البيانات <span>⇩</span></button></div>
+      </section>
+
+      <footer class="footer"><span> NORTHSTAR / CLOUD SECURITY ROADMAP</span><span>Built for focused learning · 2026—27</span></footer>
+    </main>
+  </div>
+  <div class="toast" id="toast"></div>
+  <script src="app.js"></script>
+</body>
+</html>
