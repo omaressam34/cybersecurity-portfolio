@@ -10,6 +10,7 @@ A cybersecurity portfolio focused on **Cloud Security** and **Identity and Acces
 
 ## Repository layout
 
+- [`cloud-security-roadmap-dashboard/`](cloud-security-roadmap-dashboard/) — interactive Arabic roadmap dashboard for learning AWS Cloud Security.
 - `notes/` — organized study notes and concise references.
 - `vulnerability-research/` — sanitized research notes and write-ups that are safe to publish.
 - `projects/` — practical security tools, implementations, and project write-ups.
