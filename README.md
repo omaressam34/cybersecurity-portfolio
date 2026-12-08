@@ -8,9 +8,12 @@ A cybersecurity portfolio focused on **Cloud Security** and **Identity and Acces
 - **IAM:** authentication and authorization, role and policy design, access reviews, identity lifecycle, and federation.
 - **Bug Hunting & Vulnerability Research:** finding security weaknesses, validating impact responsibly, and reporting findings through authorized disclosure channels.
 
+## Featured project
+
+- [Cloud Security Roadmap Dashboard](cloud-security-roadmap-dashboard/) — interactive Arabic roadmap dashboard for learning AWS Cloud Security. [Open the live dashboard](https://omaressam34.github.io/cybersecurity-portfolio/).
+
 ## Repository layout
 
-- [`cloud-security-roadmap-dashboard/`](cloud-security-roadmap-dashboard/) — interactive Arabic roadmap dashboard for learning AWS Cloud Security.
 - `notes/` — organized study notes and concise references.
 - `vulnerability-research/` — sanitized research notes and write-ups that are safe to publish.
 - `projects/` — practical security tools, implementations, and project write-ups.
