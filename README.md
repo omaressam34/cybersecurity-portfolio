@@ -1,4 +1,4 @@
-# Cybersecurity Portfolio
+# Cybersecurity
 
 A cybersecurity portfolio focused on **Cloud Security** and **Identity and Access Management (IAM)**, alongside hands-on bug hunting and vulnerability research. I have practical experience identifying security vulnerabilities and reporting them through authorized disclosure channels.
 
